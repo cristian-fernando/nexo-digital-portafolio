@@ -1,0 +1,6 @@
+{
+  "name": "Nexo Digital",
+  "description": "Transformación digital profesional para negocios tradicionales, restaurantes, industrias y servicios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
